@@ -1,0 +1,20 @@
+{
+  "name": "multi-agent-research-system",
+  "version": "1.0.0",
+  "description": "Multi-Agent Research & Report System using OpenAI Agents SDK with Gemini",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["openai", "agents", "research", "multi-agent", "tavily", "gemini"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openai/agents": "^0.17.0",
+    "@tavily/core": "^0.7.8",
+    "dotenv": "^16.4.5",
+    "zod": "^4.0.0"
+  }
+}
